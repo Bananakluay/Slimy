@@ -42,9 +42,10 @@
 | :---: | :---: |
 | ![Big Slime](previews/split.png) | ![Dual Slimes](previews/merge.png) |
 
-| Pause Menu |
-| :---: |
-| ![Pause Menu](previews/pause.png) |
+<div align="center">
+  <p><strong>Pause Menu</strong></p>
+  <img src="previews/pause.png" alt="Pause Menu" width="50%" />
+</div>
 
 ---
 
@@ -93,7 +94,7 @@ Game objects (`Player`, `Box`, `Spike`, `ArrowTrap`, `ArrowRush`, `TileBlock`, `
 ## 🛠️ Tools & Tech Stack
 
 - **Language:** Java
-- **IDEs:** Visual Studio Code, Eclipse
+- **IDE:** Visual Studio Code
 - **Art & Level Design:** Aseprite (sprites), Pixilart (level & element design)
 - **Packaging:** Launch4j (Java `.jar` to Windows `.exe` wrapper)
 - **Version Control:** GitHub Desktop
