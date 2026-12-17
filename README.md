@@ -96,7 +96,6 @@ Game objects (`Player`, `Box`, `Spike`, `ArrowTrap`, `ArrowRush`, `TileBlock`, `
 - **Language:** Java
 - **IDE:** Visual Studio Code
 - **Art & Level Design:** Aseprite (sprites), Pixilart (level & element design)
-- **Packaging:** Launch4j (Java `.jar` to Windows `.exe` wrapper)
 - **Version Control:** GitHub Desktop
 
 ---
