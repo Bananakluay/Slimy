@@ -1,4 +1,8 @@
-# Slimy — 2D Puzzle-Platformer
+<div align="center">
+
+# Slimy
+
+**A 2D puzzle-platformer built in Java with a custom Entity Component System (ECS).**
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Architecture](https://img.shields.io/badge/Architecture-OOP%20%26%20ECS-blue?style=for-the-badge)
@@ -6,17 +10,13 @@
 ![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse-ide&logoColor=white)
 ![Aseprite](https://img.shields.io/badge/Aseprite-7D929E?style=for-the-badge&logo=aseprite&logoColor=white)
 
-> **Slimy** is a 2D adventure puzzle-platformer built in **Java** using a custom **Entity Component System (ECS)** architecture. Developed by **Group Tomato123** as a practical study in Object-Oriented Programming (OOP), game physics, and modular software design.
+<br />
 
-![Slimy Main Menu](previews/menu.png)
+<img src="previews/demo.gif" alt="Slimy Gameplay Demo" width="75%" />
 
----
+<p><em>Split, switch, and merge slimes to solve physics-based puzzles.</em></p>
 
-## 🎥 Gameplay Demo
-
-<video src="previews/gameplay.mp4" controls="controls" muted="muted" style="max-width: 100%;"></video>
-
-_(Note: If the embedded `<video>` player doesn't render on your viewer, [click here to watch/download `previews/gameplay.mp4`](previews/gameplay.mp4) — or drag and drop `gameplay.mp4` into the GitHub README web editor so GitHub auto-generates its native video player.)_
+</div>
 
 ---
 
@@ -35,29 +35,29 @@ _(Note: If the embedded `<video>` player doesn't render on your viewer, [click h
 
 ## 📸 Screenshots
 
-|            Main Menu            |            Level Select             |
-| :-----------------------------: | :---------------------------------: |
+| Main Menu | Level Select |
+| :---: | :---: |
 | ![Main Menu](previews/menu.png) | ![Level Select](previews/level.png) |
 
-|       Gameplay (Big Slime)       |       Gameplay (Dual Slimes)       |
-| :------------------------------: | :--------------------------------: |
+| Gameplay (Big Slime) | Gameplay (Dual Slimes) |
+| :---: | :---: |
 | ![Big Slime](previews/split.png) | ![Dual Slimes](previews/merge.png) |
 
-|            Pause Menu             |
-| :-------------------------------: |
+| Pause Menu |
+| :---: |
 | ![Pause Menu](previews/pause.png) |
 
 ---
 
 ## 🎮 Controls
 
-|      Key       | Action                                                                             |
-| :------------: | :--------------------------------------------------------------------------------- |
-| **`A` / `D`**  | Move left / right                                                                  |
-|    **`W`**     | Jump _(hold for a higher jump)_                                                    |
-| **`SPACEBAR`** | Split into 2 small slimes / Merge back into 1 big slime _(must be close together)_ |
-|    **`R`**     | Switch active slime _(when split)_                                                 |
-|   **`ESC`**    | Pause game                                                                         |
+| Key | Action |
+| :---: | :--- |
+| **`A` / `D`** | Move left / right |
+| **`W`** | Jump *(hold for a higher jump)* |
+| **`SPACEBAR`** | Split into 2 small slimes / Merge back into 1 big slime *(must be close together)* |
+| **`R`** | Switch active slime *(when split)* |
+| **`ESC`** | Pause game |
 
 ---
 
@@ -66,7 +66,6 @@ _(Note: If the embedded `<video>` player doesn't render on your viewer, [click h
 To move beyond classroom theory and build a maintainable, extensible game engine, **Slimy** combines **Object-Oriented Programming (OOP)** with an **Entity Component System (ECS)** pattern.
 
 ### 1. Core System Managers
-
 - **`Game`**: Central game loop executing continuous `update()` (input & scene state) and `render()` (current scene graphics) cycles.
 - **`Window` & `GamePanel`**: Manages the application window and custom rendering canvas.
 - **`SceneManager`**: Handles transitions across `MenuScene`, `OptionScene`, `LevelScene`, `PauseScene`, and `EndScene`.
@@ -75,20 +74,18 @@ To move beyond classroom theory and build a maintainable, extensible game engine
 - **`EntityManager` & `PlayerManager`**: Coordinates entity lifecycles and player state (merged vs. split).
 
 ### 2. Entity Component System (ECS)
-
 Game objects (`Player`, `Box`, `Spike`, `ArrowTrap`, `ArrowRush`, `TileBlock`, `Gate`, `Door`, `BombButton`) are composed from reusable components rather than deep inheritance trees:
 
-| Component        | Responsibility                                                                                                         |
-| :--------------- | :--------------------------------------------------------------------------------------------------------------------- |
-| **`Bounds`**     | Detects overlaps/collisions between entities and emits collision data (`left`, `right`, `top`, `bottom`).              |
-| **`Rigidbody`**  | Handles velocity, pushing mechanics, and collision resolution to prevent entities from passing through walls.          |
-| **`Physics2D`**  | Applies gravity force to entities that have a `Rigidbody` component.                                                   |
-| **`Detector`**   | Accepts a custom `Behavior` in its constructor to trigger specific actions when overlapped by another entity's bounds. |
-| **`Controller`** | Translates player input into movement and state changes.                                                               |
-| **`Animation`**  | Manages sprite frame sequences via `addAnimation()`.                                                                   |
+| Component | Responsibility |
+| :--- | :--- |
+| **`Bounds`** | Detects overlaps/collisions between entities and emits collision data (`left`, `right`, `top`, `bottom`). |
+| **`Rigidbody`** | Handles velocity, pushing mechanics, and collision resolution to prevent entities from passing through walls. |
+| **`Physics2D`** | Applies gravity force to entities that have a `Rigidbody` component. |
+| **`Detector`** | Accepts a custom `Behavior` in its constructor to trigger specific actions when overlapped by another entity's bounds. |
+| **`Controller`** | Translates player input into movement and state changes. |
+| **`Animation`** | Manages sprite frame sequences via `addAnimation()`. |
 
 #### Example Entity Compositions
-
 - **Box:** `Bounds` + `Rigidbody` + `Physics2D`
 - **Player:** `Bounds` + `Rigidbody` + `Physics2D` + `Controller` + `Animation`
 
@@ -107,9 +104,7 @@ Game objects (`Player`, `Box`, `Spike`, `ArrowTrap`, `ArrowRush`, `TileBlock`, `
 ## 🚀 How to Run
 
 ### Option 1: Run the `.jar` Directly (Requires Java)
-
 1. Clone or download this repository.
 2. Make sure Java is installed, then run:
    ```bash
    java -jar Slimy.jar
-   ```
