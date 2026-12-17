@@ -103,7 +103,6 @@ Game objects (`Player`, `Box`, `Spike`, `ArrowTrap`, `ArrowRush`, `TileBlock`, `
 
 ## 🚀 How to Run
 
-### Option 1: Run the `.jar` Directly (Requires Java)
 1. Clone or download this repository.
 2. Make sure Java is installed, then run:
    ```bash
